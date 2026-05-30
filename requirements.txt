@@ -1,0 +1,21 @@
+# scg-NAVA — inference-only dependencies.
+# torch / torchvision / torchaudio are provided by the ComfyUI environment.
+# flash-attn must be installed separately (build): pip install flash-attn --no-build-isolation
+
+diffusers>=0.35.2
+transformers>=4.56.0
+accelerate>=1.10.0
+safetensors>=0.4.0
+huggingface_hub>=0.25.0
+sentencepiece>=0.2.0
+tokenizers>=0.20
+einops>=0.8.0
+numpy
+scipy
+PyYAML>=6.0
+tqdm>=4.65
+ftfy
+regex
+soundfile
+imageio
+imageio-ffmpeg

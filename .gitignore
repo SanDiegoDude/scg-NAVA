@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Local-only resume notes (manually copied between machines, never tracked).
+HANDOFF.md
+
+# Upstream clone kept locally for reference only — not part of the node pack.
+_upstream/
+
+# Weights live in ComfyUI/models/NAVA, never in the repo.
+*.safetensors
+*.ckpt
+*.pth
